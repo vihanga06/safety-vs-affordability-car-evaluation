@@ -1,0 +1,37 @@
+evaluation,system_key,short_key,system_title,subset,n_samples,true_unacc_count,non_unacc_count,accuracy,accuracy_sd,false_approval_count,false_approval_count_sd,false_approval_rate,false_approval_rate_sd,non_unacc_approval_recall,non_unacc_approval_recall_sd,non_unacc_exact_recall,non_unacc_exact_recall_sd,n_valid_approval_recall,n_valid_exact_recall
+seed_42,hierarchical_safety_first,alg1,Algorithm 1: Safety-First Hierarchical Rules,conflict_combined,57.0,52.0,5.0,0.894737,,6.0,,0.115385,,1.0,,1.0,,1,1
+seed_42,hierarchical_safety_first,alg1,Algorithm 1: Safety-First Hierarchical Rules,conflict_c1_safe_expensive,28.0,23.0,5.0,0.785714,,6.0,,0.26087,,1.0,,1.0,,1,1
+seed_42,hierarchical_safety_first,alg1,Algorithm 1: Safety-First Hierarchical Rules,conflict_c2_unsafe_affordable,29.0,29.0,0.0,1.0,,0.0,,0.0,,,,,,0,0
+seed_42,weighted_multi_attribute,alg2,Algorithm 2: Weighted Multi-Attribute Rules,conflict_combined,57.0,52.0,5.0,0.789474,,11.0,,0.211538,,1.0,,0.8,,1,1
+seed_42,weighted_multi_attribute,alg2,Algorithm 2: Weighted Multi-Attribute Rules,conflict_c1_safe_expensive,28.0,23.0,5.0,0.642857,,9.0,,0.391304,,1.0,,0.8,,1,1
+seed_42,weighted_multi_attribute,alg2,Algorithm 2: Weighted Multi-Attribute Rules,conflict_c2_unsafe_affordable,29.0,29.0,0.0,0.931034,,2.0,,0.068966,,,,,,0,0
+seed_42,data_derived_induction,alg3,Algorithm 3: Data-Derived Rule Induction,conflict_combined,57.0,52.0,5.0,1.0,,0.0,,0.0,,1.0,,1.0,,1,1
+seed_42,data_derived_induction,alg3,Algorithm 3: Data-Derived Rule Induction,conflict_c1_safe_expensive,28.0,23.0,5.0,1.0,,0.0,,0.0,,1.0,,1.0,,1,1
+seed_42,data_derived_induction,alg3,Algorithm 3: Data-Derived Rule Induction,conflict_c2_unsafe_affordable,29.0,29.0,0.0,1.0,,0.0,,0.0,,,,,,0,0
+seed_42,data_derived_induction_tuned,alg3_tuned,Algorithm 3 (validation-tuned),conflict_combined,57.0,52.0,5.0,1.0,,0.0,,0.0,,1.0,,1.0,,1,1
+seed_42,data_derived_induction_tuned,alg3_tuned,Algorithm 3 (validation-tuned),conflict_c1_safe_expensive,28.0,23.0,5.0,1.0,,0.0,,0.0,,1.0,,1.0,,1,1
+seed_42,data_derived_induction_tuned,alg3_tuned,Algorithm 3 (validation-tuned),conflict_c2_unsafe_affordable,29.0,29.0,0.0,1.0,,0.0,,0.0,,,,,,0,0
+seed_42,baseline_majority,baseline_a,Baseline A: Majority-Class Classifier ('unacc'),conflict_combined,57.0,52.0,5.0,0.912281,,0.0,,0.0,,0.0,,0.0,,1,1
+seed_42,baseline_majority,baseline_a,Baseline A: Majority-Class Classifier ('unacc'),conflict_c1_safe_expensive,28.0,23.0,5.0,0.821429,,0.0,,0.0,,0.0,,0.0,,1,1
+seed_42,baseline_majority,baseline_a,Baseline A: Majority-Class Classifier ('unacc'),conflict_c2_unsafe_affordable,29.0,29.0,0.0,1.0,,0.0,,0.0,,,,,,0,0
+seed_42,baseline_safety_stump,baseline_b,Baseline B: Single-Attribute Safety Stump,conflict_combined,57.0,52.0,5.0,0.596491,,23.0,,0.442308,,1.0,,1.0,,1,1
+seed_42,baseline_safety_stump,baseline_b,Baseline B: Single-Attribute Safety Stump,conflict_c1_safe_expensive,28.0,23.0,5.0,0.178571,,23.0,,1.0,,1.0,,1.0,,1,1
+seed_42,baseline_safety_stump,baseline_b,Baseline B: Single-Attribute Safety Stump,conflict_c2_unsafe_affordable,29.0,29.0,0.0,1.0,,0.0,,0.0,,,,,,0,0
+30_split_mean_sd,hierarchical_safety_first,alg1,Algorithm 1: Safety-First Hierarchical Rules,conflict_combined,,,,0.831258,0.037666,9.433333,2.269488,0.182929,0.040828,1.0,0.0,1.0,0.0,29,29
+30_split_mean_sd,hierarchical_safety_first,alg1,Algorithm 1: Safety-First Hierarchical Rules,conflict_c1_safe_expensive,,,,0.66339,0.072737,9.433333,2.269488,0.396873,0.079188,1.0,0.0,1.0,0.0,29,29
+30_split_mean_sd,hierarchical_safety_first,alg1,Algorithm 1: Safety-First Hierarchical Rules,conflict_c2_unsafe_affordable,,,,1.0,0.0,0.0,0.0,0.0,0.0,,,,,0,0
+30_split_mean_sd,weighted_multi_attribute,alg2,Algorithm 2: Weighted Multi-Attribute Rules,conflict_combined,,,,0.738904,0.051951,13.8,3.067066,0.267129,0.052143,0.935057,0.193257,0.783744,0.239777,29,29
+30_split_mean_sd,weighted_multi_attribute,alg2,Algorithm 2: Weighted Multi-Attribute Rules,conflict_c1_safe_expensive,,,,0.629812,0.084927,9.6,2.540703,0.403308,0.08792,0.935057,0.193257,0.783744,0.239777,29,29
+30_split_mean_sd,weighted_multi_attribute,alg2,Algorithm 2: Weighted Multi-Attribute Rules,conflict_c2_unsafe_affordable,,,,0.845498,0.073074,4.2,1.749877,0.154502,0.073074,,,,,0,0
+30_split_mean_sd,data_derived_induction,alg3,Algorithm 3: Data-Derived Rule Induction,conflict_combined,,,,0.993373,0.011327,0.033333,0.182574,0.000565,0.003094,0.927833,0.13768,0.927833,0.13768,29,29
+30_split_mean_sd,data_derived_induction,alg3,Algorithm 3: Data-Derived Rule Induction,conflict_c1_safe_expensive,,,,0.986542,0.023584,0.033333,0.182574,0.001389,0.007607,0.927833,0.13768,0.927833,0.13768,29,29
+30_split_mean_sd,data_derived_induction,alg3,Algorithm 3: Data-Derived Rule Induction,conflict_c2_unsafe_affordable,,,,1.0,0.0,0.0,0.0,0.0,0.0,,,,,0,0
+30_split_mean_sd,data_derived_induction_tuned,alg3_tuned,Algorithm 3 (validation-tuned),conflict_combined,,,,0.994801,0.022608,0.033333,0.182574,0.000565,0.003094,0.970936,0.131734,0.970936,0.131734,29,29
+30_split_mean_sd,data_derived_induction_tuned,alg3_tuned,Algorithm 3 (validation-tuned),conflict_c1_safe_expensive,,,,0.990282,0.041656,0.033333,0.182574,0.001389,0.007607,0.970936,0.131734,0.970936,0.131734,29,29
+30_split_mean_sd,data_derived_induction_tuned,alg3_tuned,Algorithm 3 (validation-tuned),conflict_c2_unsafe_affordable,,,,1.0,0.0,0.0,0.0,0.0,0.0,,,,,0,0
+30_split_mean_sd,baseline_majority,baseline_a,Baseline A: Majority-Class Classifier ('unacc'),conflict_combined,,,,0.922495,0.034971,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,29,29
+30_split_mean_sd,baseline_majority,baseline_a,Baseline A: Majority-Class Classifier ('unacc'),conflict_c1_safe_expensive,,,,0.847394,0.06444,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,29,29
+30_split_mean_sd,baseline_majority,baseline_a,Baseline A: Majority-Class Classifier ('unacc'),conflict_c2_unsafe_affordable,,,,1.0,0.0,0.0,0.0,0.0,0.0,,,,,0,0
+30_split_mean_sd,baseline_safety_stump,baseline_b,Baseline B: Single-Attribute Safety Stump,conflict_combined,,,,0.57242,0.064373,23.9,3.853793,0.463638,0.067431,1.0,0.0,1.0,0.0,29,29
+30_split_mean_sd,baseline_safety_stump,baseline_b,Baseline B: Single-Attribute Safety Stump,conflict_c1_safe_expensive,,,,0.152606,0.06444,23.9,3.853793,1.0,0.0,1.0,0.0,1.0,0.0,29,29
+30_split_mean_sd,baseline_safety_stump,baseline_b,Baseline B: Single-Attribute Safety Stump,conflict_c2_unsafe_affordable,,,,1.0,0.0,0.0,0.0,0.0,0.0,,,,,0,0

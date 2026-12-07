@@ -1,0 +1,121 @@
+system_key,system_title,system_category,subset,class_label,precision,recall,f1,support
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,full_test_set,unacc,0.910506,0.966942,0.937876,242
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,full_test_set,acc,0.675,0.701299,0.687898,77
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,full_test_set,good,0.4,0.142857,0.210526,14
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,full_test_set,vgood,1.0,0.307692,0.470588,13
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_combined,unacc,1.0,0.884615,0.938776,52
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_combined,acc,0.454545,1.0,0.625,5
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_combined,good,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_combined,vgood,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c1_safe_expensive,unacc,1.0,0.73913,0.85,23
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c1_safe_expensive,acc,0.454545,1.0,0.625,5
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c1_safe_expensive,good,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c1_safe_expensive,vgood,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,unacc,1.0,1.0,1.0,29
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,acc,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,good,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,vgood,0.0,0.0,0.0,0
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,non_conflict_subset,unacc,0.890995,0.989474,0.937656,190
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,non_conflict_subset,acc,0.710145,0.680556,0.695035,72
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,non_conflict_subset,good,0.4,0.142857,0.210526,14
+hierarchical_safety_first,Algorithm 1: Safety-First Hierarchical Rules,rule_based_algorithm,non_conflict_subset,vgood,1.0,0.307692,0.470588,13
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,full_test_set,unacc,0.964126,0.88843,0.924731,242
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,full_test_set,acc,0.62069,0.701299,0.658537,77
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,full_test_set,good,0.291667,0.5,0.368421,14
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,full_test_set,vgood,0.583333,0.538462,0.56,13
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_combined,unacc,1.0,0.788462,0.88172,52
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_combined,acc,0.266667,0.8,0.4,5
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_combined,good,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_combined,vgood,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c1_safe_expensive,unacc,1.0,0.608696,0.756757,23
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c1_safe_expensive,acc,0.307692,0.8,0.444444,5
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c1_safe_expensive,good,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c1_safe_expensive,vgood,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,unacc,1.0,0.931034,0.964286,29
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,acc,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,good,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,conflict_c2_unsafe_affordable,vgood,0.0,0.0,0.0,0
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,non_conflict_subset,unacc,0.956044,0.915789,0.935484,190
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,non_conflict_subset,acc,0.694444,0.694444,0.694444,72
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,non_conflict_subset,good,0.304348,0.5,0.378378,14
+weighted_multi_attribute,Algorithm 2: Weighted Multi-Attribute Rules,rule_based_algorithm,non_conflict_subset,vgood,0.583333,0.538462,0.56,13
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,full_test_set,unacc,0.86121,1.0,0.92543,242
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,full_test_set,acc,0.945455,0.675325,0.787879,77
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,full_test_set,good,0.8,0.285714,0.421053,14
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,full_test_set,vgood,1.0,0.384615,0.555556,13
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_combined,unacc,1.0,1.0,1.0,52
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_combined,acc,1.0,1.0,1.0,5
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_combined,good,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_combined,vgood,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c1_safe_expensive,unacc,1.0,1.0,1.0,23
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c1_safe_expensive,acc,1.0,1.0,1.0,5
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c1_safe_expensive,good,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c1_safe_expensive,vgood,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c2_unsafe_affordable,unacc,1.0,1.0,1.0,29
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c2_unsafe_affordable,acc,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c2_unsafe_affordable,good,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,conflict_c2_unsafe_affordable,vgood,0.0,0.0,0.0,0
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,non_conflict_subset,unacc,0.829694,1.0,0.906921,190
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,non_conflict_subset,acc,0.94,0.652778,0.770492,72
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,non_conflict_subset,good,0.8,0.285714,0.421053,14
+data_derived_induction,Algorithm 3: Data-Derived Rule Induction,rule_based_algorithm,non_conflict_subset,vgood,1.0,0.384615,0.555556,13
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,full_test_set,unacc,1.0,1.0,1.0,242
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,full_test_set,acc,0.948718,0.961039,0.954839,77
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,full_test_set,good,0.733333,0.785714,0.758621,14
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,full_test_set,vgood,0.636364,0.538462,0.583333,13
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_combined,unacc,1.0,1.0,1.0,52
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_combined,acc,1.0,1.0,1.0,5
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_combined,good,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_combined,vgood,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c1_safe_expensive,unacc,1.0,1.0,1.0,23
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c1_safe_expensive,acc,1.0,1.0,1.0,5
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c1_safe_expensive,good,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c1_safe_expensive,vgood,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c2_unsafe_affordable,unacc,1.0,1.0,1.0,29
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c2_unsafe_affordable,acc,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c2_unsafe_affordable,good,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,conflict_c2_unsafe_affordable,vgood,0.0,0.0,0.0,0
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,non_conflict_subset,unacc,1.0,1.0,1.0,190
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,non_conflict_subset,acc,0.945205,0.958333,0.951724,72
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,non_conflict_subset,good,0.733333,0.785714,0.758621,14
+data_derived_induction_tuned,Algorithm 3 (validation-tuned),rule_based_algorithm,non_conflict_subset,vgood,0.636364,0.538462,0.583333,13
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,full_test_set,unacc,0.699422,1.0,0.823129,242
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,full_test_set,acc,0.0,0.0,0.0,77
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,full_test_set,good,0.0,0.0,0.0,14
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,full_test_set,vgood,0.0,0.0,0.0,13
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_combined,unacc,0.912281,1.0,0.954128,52
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_combined,acc,0.0,0.0,0.0,5
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_combined,good,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_combined,vgood,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c1_safe_expensive,unacc,0.821429,1.0,0.901961,23
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c1_safe_expensive,acc,0.0,0.0,0.0,5
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c1_safe_expensive,good,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c1_safe_expensive,vgood,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c2_unsafe_affordable,unacc,1.0,1.0,1.0,29
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c2_unsafe_affordable,acc,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c2_unsafe_affordable,good,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,conflict_c2_unsafe_affordable,vgood,0.0,0.0,0.0,0
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,non_conflict_subset,unacc,0.657439,1.0,0.793319,190
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,non_conflict_subset,acc,0.0,0.0,0.0,72
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,non_conflict_subset,good,0.0,0.0,0.0,14
+baseline_majority,Baseline A: Majority-Class Classifier ('unacc'),reference_baseline,non_conflict_subset,vgood,0.0,0.0,0.0,13
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,full_test_set,unacc,0.808333,0.801653,0.804979,242
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,full_test_set,acc,0.377358,0.519481,0.437158,77
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,full_test_set,good,0.0,0.0,0.0,14
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,full_test_set,vgood,0.0,0.0,0.0,13
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_combined,unacc,1.0,0.557692,0.716049,52
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_combined,acc,0.178571,1.0,0.30303,5
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_combined,good,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_combined,vgood,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c1_safe_expensive,unacc,0.0,0.0,0.0,23
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c1_safe_expensive,acc,0.178571,1.0,0.30303,5
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c1_safe_expensive,good,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c1_safe_expensive,vgood,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c2_unsafe_affordable,unacc,1.0,1.0,1.0,29
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c2_unsafe_affordable,acc,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c2_unsafe_affordable,good,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,conflict_c2_unsafe_affordable,vgood,0.0,0.0,0.0,0
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,non_conflict_subset,unacc,0.781991,0.868421,0.822943,190
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,non_conflict_subset,acc,0.448718,0.486111,0.466667,72
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,non_conflict_subset,good,0.0,0.0,0.0,14
+baseline_safety_stump,Baseline B: Single-Attribute Safety Stump,reference_baseline,non_conflict_subset,vgood,0.0,0.0,0.0,13
